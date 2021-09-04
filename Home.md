@@ -3,6 +3,8 @@ Welcome to the pyomyo wiki!
 Python Open-source Myo library (PyoMyo) is a driver made for the Thalmic Labs Myo that implements a Bluetooth protocol over Serial using the included dongle.
 
 # The Myo
+![An image of the Myo armband from the front.](https://miro.medium.com/max/1050/0*759lqfB_1AcpBMi_.jpg)
+
 The Myo is a consumer 8 channel armband capable of recording sEMG data at 200 Hz. The raw signal is digitised with an 8-bit analog-to-digital converter giving measurements from -128 to 127. This 8-bit signed data can be streamed directly (mode 0x03) or data can be filtered and then sent (mode 0x02). Data can also be rectified (by taking the absolute value) and filtered on the band and then streamed over Bluetooth Low Energy (BLE) at 50 Hz (mode 1).
 
 ### Comparison to other libraries:
@@ -14,3 +16,17 @@ Multiple libraries have been developed to interface with the Myo using Python. J
 
 #### Myo-Raw
 [Myo-raw](https://github.com/dzhu/myo-raw) is a Python 2 implementation that communicates over the Bluegiga BLED112 proprietary dongle using a virtual serial port. It claims to access the “raw” sEMG and IMU data collected by the Myo and supports Windows, Linux and macOS.
+
+### Pyo Myo
+PyoMyo was originally forked from myo-raw with [many useful additions from Alvipe](https://github.com/dzhu/myo-raw/pull/23) added, these include a commands to read battery level, stop the Myo sleeping and change the colour of the LEDs. 
+
+Bug fixes for Myo-Raw:
+1. Stopped the Myo disconnecting after 30 seconds.
+2. Correctly handelled Bluetooth values to stop crashing. 
+3. Refactored code to upgrade from Python2 to Python3. 
+
+Added Features:
+1. The ability to use all three of Myo's modes.
+2. Multithreading support. 
+3. Windows + Linux support. 
+4. Examples for multithreading, use with live plotting for matplotlib and pygame. 
