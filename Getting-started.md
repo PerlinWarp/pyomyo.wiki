@@ -2,6 +2,9 @@ First install pyomyo, which should also install it's only dependency pyserial.
 ```
 pip install pyomyo
 ```
+
+<img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" width="400"/>  
+
 PyoMyo uses the dongle included to communicate with the Myo.
 PyoMyo communicates to the dongle over serial which then sends BLE packets to the Myo.
 
@@ -54,10 +57,12 @@ if __name__ == "__main__":
 		quit()
 ```
 
+
+
 Try plugging in the dongle and moving the Myo, if the LEDs are on, they are listening for your dongle.
 Note: Unless sent a power off command, the Myo never turns off. If it does turn off, charging it will cause it to turn on. The Myo does sleep, but putting it on or moving it should turn it back on. 
 
-The Myo should be placed at the top of your forearm, with the bar power LED facing down.
+The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand.
 If the LEDs turn orange and the Myo vibrates, you should see readings coming though.
 Try making a fist and squeezing, you should see some change in values. 
 
