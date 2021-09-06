@@ -15,7 +15,7 @@ from pyomyo import Myo, emg_mode
 q = multiprocessing.Queue()
 
 def worker(q):
-	m = Myo(mode=emg_mode.FILTERED)
+	m = Myo(mode=emg_mode.RAW)
 	m.connect()
 	
 	def add_to_queue(emg, movement):
@@ -53,3 +53,24 @@ if __name__ == "__main__":
 		print("Quitting")
 		quit()
 ```
+
+Try plugging in the dongle and moving the Myo, if the LEDs are on, they are listening for your dongle.
+Note: Unless sent a power off command, the Myo never turns off. If it does turn off, charging it will cause it to turn on. The Myo does sleep, but putting it on or moving it should turn it back on. 
+
+The Myo should be placed at the top of your forearm, with the bar power LED facing down.
+If the LEDs turn orange and the Myo vibrates, you should see readings coming though.
+Try making a fist and squeezing, you should see some change in values. 
+
+To make the EMG signals easier to interpret, try changing the EMG mode.
+From:
+```
+m = Myo(mode=emg_mode.RAW)
+```
+To:
+```
+m = Myo(mode=emg_mode.PREPROCESSED)
+```
+Squeezing your fist should now increase the values printed.
+
+Help is available on the discord in the pyomyo channel, [which can be joined using this link.](https://discord.gg/mG58PVyk83)
+ 
