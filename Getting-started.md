@@ -62,6 +62,8 @@ if __name__ == "__main__":
 Try plugging in the dongle and moving the Myo, if the LEDs are on, they are listening for your dongle.
 Note: Unless sent a power off command, the Myo never turns off. If it does turn off, charging it will cause it to turn on. The Myo does sleep, but putting it on or moving it should turn it back on. 
 
+<img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." width="400"/>  
+
 The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand.
 If the LEDs turn orange and the Myo vibrates, you should see readings coming though.
 Try making a fist and squeezing, you should see some change in values. 
