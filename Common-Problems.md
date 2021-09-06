@@ -70,4 +70,29 @@ The thread should just get data and put it in a queue so another thread can deal
   
 When making a game you might want to get the Myo to vibrate when you score, this can be solved by sending a message to the worker thread. See the [multiprocessing docs](https://docs.python.org/3/library/multiprocessing.html#exchanging-objects-between-processes) for help on doing this. 
 
+## Runtime Error
+```
+    raise RuntimeError('''
+RuntimeError:
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
 
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+```
+
+Make sure you start the worker process inside of ``if __name__ == "main":"``
+e.g.
+```
+if __name__ == "__main__":
+	p = multiprocessing.Process(target=worker, args=(q,))
+	p.start()
+```
