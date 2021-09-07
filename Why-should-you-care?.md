@@ -20,3 +20,16 @@ In 1937 the famous neuroscientist Wilder Penfield, drew a map of the brain by st
 ![A 2-D cortical motor homunculus from Wikipedia.](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Motor_homunculus.svg/330px-Motor_homunculus.svg.png)
 
 These show a large part of our brain is used to control our hands. 
+
+### The need for a meta layer
+Back in 2018 (hence the flag, it was the World Cup), I was reading signals from an EEG inside a kids star wars toy.
+  
+![Turning on an LED with EEG](https://media2.giphy.com/media/g1dvD9bp1bPyHRDC0c/giphy.gif?cid=790b7611241f89f70f61fb63391dd631819a6484176c1f46&rid=giphy.gif&ct=g)
+
+When I think hard enough to turn the light on, it comes on, I then look to see that it worked, and the light goes off. 
+When I am looking at the light I am no longer thinking to turn to light on. At that moment I am observing the light. This is a subtle but important difference.
+
+For this reason, I am not convinced it's a good idea to control things with our thoughts, our thoughts change all the time, we do not always want all of our thoughts to become actions, we need to think about it first then decide and then do.  
+Luckily we have evolved a system to solve this exact problem, the central nervous system. 
+
+We can use EMG to read from this system, without the need for implanting chips in our brain or the ethical and privacy nightmares which that would cause.
