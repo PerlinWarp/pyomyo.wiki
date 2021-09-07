@@ -1,4 +1,4 @@
-*This page is a work in progress*
+*This page is a work in progress and probably full of errors, feel free to send corrections on the [discord](https://discord.gg/rJGJYNKK).*
 
 ### Output has advanced, input has not. 
 While display technology has advanced from writing to screens to VR, input technology has been much slower to develop. 
@@ -11,15 +11,34 @@ This lead to many games displaying a virtual joystick using a touch screen, inst
 I believe we are at the same point with VR. 
 ![Improved Skyrim VR controls.](https://i.redd.it/fki2gkoi8ks01.jpg)
 Pictured is Skyrim VR's controls, which maybe are learnable for a hard core gamer who knows where each controller button is even without being able to see them due to wearing the VR headset, but they're not intuitive, especially for a non gamer. 
-In order for XR to reach the mainstream we need better input.  
+In order for VR to reach the mainstream we need better input.  
+
+Input for smart glasses are even more complicated.  
+Using Siri on a crowded bus is awkward, carrying around a keyboard is annoying and if you used your smart phone to pair with them then the problem hasn't really been solved just offloaded.  
+
+EMG sensors could be embedded into a watch and pick up tiny changes in neural activity allowing you to type with your hands in your pockets. 
 
 ### Neuralink and BCIs for control
+![Monkey MindPong](https://media1.giphy.com/media/yAoAa5IE9pwOrKRoLG/giphy.gif?cid=790b7611be50a9f1efd2bd1d73c8264b13e1df1bc3596143&rid=giphy.gif&ct=g)
 
+A recent Neuralink demo, [Monkey MindPong](https://www.youtube.com/watch?v=rsCul1sp4hQ) shows a nine year old Macaque playing Pong with its Neuralink.  
+Although an amazing accomplishment, the monetary cost involved in this project is extremely high but the ethics are also costly. Would you want a chip in your brain?
+
+When starting this project, I wrote an example of using the Myo to play breakout. Code [here](https://github.com/PerlinWarp/Neuro-Breakout).
+  
+![Neuro-Breakout](https://media2.giphy.com/media/sexh40j6dqOd5Z2uUh/giphy.gif?cid=790b7611822c91be4857c1739b3922c26dab21be8dd6f757&rid=giphy.gif&ct=g)
+
+This is an extremely simple project from an EMG point of view. The control part is [one line of code, with a few lines to stop jitters](https://github.com/PerlinWarp/Neuro-Breakout/blob/afc9abf319597721699734673cbe71c591c1143c/predictor.py#L9). 
+
+From a privacy point of view, if I do not want the EMG to gather data, I can just take it off, however removing a brain chip is not an easy task.
+
+## What does the neuroscience say?
 In 1937 the famous neuroscientist Wilder Penfield, drew a map of the brain by stimulating different areas of living patients' brains and noting their responses, the created map has been largely unaltered to this day and shows us that our brains were built to control our hands. 
 
 ![A 2-D cortical motor homunculus from Wikipedia.](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Motor_homunculus.svg/330px-Motor_homunculus.svg.png)
 
-These show a large part of our brain is used to control our hands. 
+Above is a map of the human motor system and shows a large part of our brain is used to control our hands. 
+Our hands are incredibly impressive from an engineering point of view, creating a robot that can pick up a glass of water that it has no prior information on is difficult from a control task, but something a toddler can do. 
 
 ### The need for a meta layer
 Back in 2018 (hence the flag, it was the World Cup), I was reading signals from an EEG inside a kids star wars toy.
