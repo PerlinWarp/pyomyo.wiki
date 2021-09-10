@@ -16,6 +16,8 @@ Twitter - https://twitter.com/perlinwarp
 Reddit - https://www.reddit.com/user/PerlinWarp/  
 
 ### Making hardware
+[Here's What's Preventing You From Finishing Projects - Zack Freedman, YouTube](https://www.youtube.com/watch?v=L1j93RnIxEo)
+
 Myoware Alpha circuit, start here:
 https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/
 
