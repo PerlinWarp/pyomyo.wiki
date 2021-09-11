@@ -8,8 +8,7 @@ open-gloves driver:
 https://github.com/LucidVR/opengloves-driver
 
 **Related Projects**  
-Lucid Gloves - Data gloves for VR, including haptics  
-https://www.youtube.com/watch?v=nmP8iGaPbeI
+Lucid Gloves - Data gloves for VR, including haptics - [YouTube Link](https://www.youtube.com/watch?v=nmP8iGaPbeI) 
 
 **Other**  
 Twitter - https://twitter.com/perlinwarp  
@@ -18,8 +17,10 @@ Reddit - https://www.reddit.com/user/PerlinWarp/
 ### Making hardware
 [Here's What's Preventing You From Finishing Projects - Zack Freedman, YouTube](https://www.youtube.com/watch?v=L1j93RnIxEo)
 
-Myoware Alpha circuit, start here:
-https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/
+#### Basic Tutorials
+* Myoware Alpha circuit, start here, [instructables link](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/)
+* [Designing a portable EMG based on the BBC micro:bit](https://blog.thomaspoulet.fr/portable-emg-microbit/) 
+
 #### Previous attempts at making an open source wristband: 
 A low cost, wireless, 3D printed armband for sEMG Hand Gesture Recognition. [paper link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6631507/)
 + Used printed circuit board for electrodes
