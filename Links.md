@@ -14,6 +14,10 @@ Lucid Gloves - Data gloves for VR, including haptics - [YouTube Link](https://ww
 Twitter - https://twitter.com/perlinwarp  
 Reddit - https://www.reddit.com/user/PerlinWarp/  
 
+## Resources
+
+Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https://www.youtube.com/watch?v=vxlPQZIwYRc)
+
 ### Making hardware
 [Here's What's Preventing You From Finishing Projects - Zack Freedman, YouTube](https://www.youtube.com/watch?v=L1j93RnIxEo)
 
