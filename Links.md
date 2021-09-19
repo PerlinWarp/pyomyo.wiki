@@ -9,6 +9,7 @@ https://github.com/LucidVR/opengloves-driver
 
 **Related Projects**  
 Lucid Gloves - Data gloves for VR, including haptics - [YouTube Link](https://www.youtube.com/watch?v=nmP8iGaPbeI) 
+ETH Zurich - [TapID](https://siplab.org/projects/TapID)
 
 **Other**  
 Twitter - https://twitter.com/perlinwarp  
