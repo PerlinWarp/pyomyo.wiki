@@ -1,15 +1,23 @@
-*This page is a work in progress and probably full of errors, feel free to send corrections on the [discord](https://discord.gg/rJGJYNKK).*
+*This page is a work in progress and probably full of errors, feel free to send corrections on the [discord](https://discord.gg/rJGJYNKK).*  
+<p align="center">
+<img src="https://media0.giphy.com/media/zKslp7Cgrf56l3poxq/giphy.gif" alt="SteamVR finger tracking" width="800"/>
+</p>
+
+**TL;DR** I've spent the last year working on EMG for finger tracking. As large tech companies are investing more into AR and VR, the input tech lags behind the output heavily. Smart glasses in particular have this problem. Using Siri on the tube is awkward, so is visual hand tracking. They both gather data from people nearby. EMG doesn't and can be used to detect signals that don't actually cause the hands to move. Possibly allowing for you to type with your hands in your pocket. The above demo shows pyomyo working with Half Life Alyx in VR, with SteamVR support and it would work even if I didn't have hands.
 
 ### Output has advanced, input has not. 
 While display technology has advanced from writing to screens to VR, input technology has been much slower to develop. 
 Typewriter is one of the longest words you can type using just the top row of a qwerty keyboard, a layout created in the early 1870s.
-Trying to find a new input device that's faster to use than the keyboard is a difficult task, but making it easy to learn is even harder. 
+Trying to find a new input device that's faster to use than the keyboard is a difficult task, but making one that's easy to learn is even harder. (Ever tried learning DVORAK then modifying all your keyboard shortcuts?)
 
 One (relatively) recent advancement in input was the touch screen, when it was released many games tried to mimic well known controls.
 This lead to many games displaying a virtual joystick using a touch screen, instead of rising to the design challenge and creating innovative controls.  
 
 I believe we are at the same point with VR. 
-![Improved Skyrim VR controls.](https://i.redd.it/fki2gkoi8ks01.jpg)
+<p align="center">
+<img src="https://i.redd.it/fki2gkoi8ks01.jpg" alt="Improved Skyrim VR controls." width="800"/>
+</p>
+
 Pictured is Skyrim VR's controls, which maybe are learnable for a hard core gamer who knows where each controller button is even without being able to see them due to wearing the VR headset, but they're not intuitive, especially for a non gamer. 
 In order for VR to reach the mainstream we need better input.  
 
