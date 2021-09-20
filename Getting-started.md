@@ -64,10 +64,10 @@ Note: Unless sent a power off command, the Myo never turns off. If it does turn 
 
 <img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." width="400"/>  
 
-The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand.
-If the LEDs turn orange and the Myo vibrates, you should see readings coming though.
-Try making a fist and squeezing, you should see some change in values. 
-
+The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand. See [Myo Placement](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement) for more details.  
+If the LEDs turn orange and the Myo vibrates, you should see readings coming though.  
+Try making a fist and squeezing, you should see some change in values.   
+  
 To make the EMG signals easier to interpret, try changing the EMG mode.
 From:
 ```
