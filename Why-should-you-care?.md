@@ -27,7 +27,9 @@ Using Siri on a crowded bus is awkward, carrying around a keyboard is annoying a
 EMG sensors could be embedded into a watch and pick up tiny changes in neural activity allowing you to type with your hands in your pockets. 
 
 ### Neuralink and BCIs for control
-![Monkey MindPong](https://media1.giphy.com/media/yAoAa5IE9pwOrKRoLG/giphy.gif?cid=790b7611be50a9f1efd2bd1d73c8264b13e1df1bc3596143&rid=giphy.gif&ct=g)
+<p align="center">
+<img src="https://media1.giphy.com/media/yAoAa5IE9pwOrKRoLG/giphy.gif?cid=790b7611be50a9f1efd2bd1d73c8264b13e1df1bc3596143&rid=giphy.gif" alt="Monkey MindPong" width="800"/>
+</p>
 
 A recent Neuralink demo, [Monkey MindPong](https://www.youtube.com/watch?v=rsCul1sp4hQ) shows a nine year old Macaque playing Pong with its Neuralink.  
 Although an amazing accomplishment, the monetary cost involved in this project is extremely high but the ethics are also costly. Would you want a chip in your brain?
