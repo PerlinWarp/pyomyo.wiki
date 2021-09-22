@@ -13,7 +13,15 @@ The above image shows that placing the Myo in different positions down the forea
 [Interosseous Muscles of the hand: [Source](https://teachmeanatomy.info/upper-limb/muscles/hand/)]  
 The muscle that abducts (spreads) the index, middle and ring fingers are the dorsal interossei. Adduction (opposite of abduction, pulling together) is achieved by the palmar interossei. Both of these muscles are intrinsic (located in the hand), therefore would likely be undetected by placing the Myo in the forearm.
  
-
+**Thumb Muscles:**  
+Extensor Pollicis Longus - Extends the Thumb  
+Abductor Pollicis Longus and Abductor Pollicis Brevis - Abduction, many papers put the Myo too high to measure this muscle then complain about thumb prediction accuracy, so placement matters.   
+  
+**Finger Muscles:**  
+Extensor Digitorum  - Extends fingers  
+Extensor Digiti Minimi - Extends the little finger  
+Extensor Indicis Proprius  - Extends the index finger  
+  
 **Sources:**  
 [1] - How do hands work? Institute for Quality and Efficiency in Health Care (IQWiG), 2018.  
 [2] - R. L. Drake, W. Vogl, and A. W. M. Mitchell, Gray’s Anatomy for Students. Elsevier, 2019.  
