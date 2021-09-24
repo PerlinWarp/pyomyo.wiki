@@ -26,7 +26,10 @@ Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https:
 #### Basic Tutorials
 * Myoware Alpha circuit, start here, [instructables link](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/)
 * [Designing a portable EMG based on the BBC micro:bit](https://blog.thomaspoulet.fr/portable-emg-microbit/) 
-
+  
+#### Intermediate Tutorials  
+* [Control anything using your muscles – How to build an EMG amplifier](https://greenhecktech.wordpress.com/2016/09/14/control-anything-using-your-muscles/)  
+  
 #### Previous attempts at making an open source wristband: 
 A low cost, wireless, 3D printed armband for sEMG Hand Gesture Recognition. [paper link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6631507/)
 + Used printed circuit board for electrodes
