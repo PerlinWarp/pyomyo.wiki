@@ -21,6 +21,7 @@ Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https:
 
 ### Making hardware
 [Here's What's Preventing You From Finishing Projects - Zack Freedman, YouTube](https://www.youtube.com/watch?v=L1j93RnIxEo)
+[Delsys Intro to sEMG - Detection and Recording](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf)
 
 #### Basic Tutorials
 * Myoware Alpha circuit, start here, [instructables link](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/)
