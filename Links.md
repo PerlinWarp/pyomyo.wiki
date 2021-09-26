@@ -49,5 +49,7 @@ https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG/open-source-hardwar
 TaoBao BrainLab - [Storepage](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-17562958114.34.42a9719apMFllD&id=619734336326) - [Info page](https://www.yuque.com/cs/products/rwe87o)
 
 ### Prosthetics
-   
+#### 3D printed prosthetics   
+
 26 year old builds $8,000 mind-controlled bionic arms - TrueLimb - [Freethink article](https://www.freethink.com/series/challengers/prosthetic-arm)  
+OpenBionics - [Website](https://openbionics.com/)
