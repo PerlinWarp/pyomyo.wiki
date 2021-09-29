@@ -12,8 +12,13 @@ Differential amplification is often used in sEMG to eliminate large noise signal
 4. Decode the signal (An ADC, some computation and a lot of knowledge)
 
 ## 1. Acquiring signal
-Commercial sEMG systems are expensive and require the use of adhesive pads, often covered with gel to increase conductivity and decrease noise. These pads are commonly used in a medical environment but are wasteful and removing them is too painful for daily use by the public.  
-Some options for cheap dry electrodes could be corkboard pins or small copper pads often sold as laptop CPU heatsinks. Electrodes could also be made by using a custom printed PCB like in the [3DC armband](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6631507/).
+Commercial sEMG systems are expensive and require the use of adhesive pads, often covered with gel to increase conductivity and decrease noise. These pads are commonly used in a medical environment but are wasteful and removing them is too painful for daily use by the public. Professional Dry electrodes are often made from Silver Chloride, but some options for cheap dry electrodes could be corkboard pins or small copper pads often sold as laptop CPU heatsinks. 
+<p align="center">
+<img src="https://i.imgur.com/GYtlNlk.jpg" width=400 />
+</p>
+Pictured above is a DIY dry electrode setup made using elastic, stick on velcro and some corkboard pins that fit into duport connectors.  
+
+Electrodes could also be made by using a custom printed PCB like in the [3DC armband](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6631507/).
 Wires from the electrodes to the amplifiers are a great place to pick up noise, so some designs curl electrode wires around each other to reduce noise and the icibci even covers the wires in tinfoil.
 
 Apart from the electrodes, care has to be taken to create a wearable design that keeps the electrodes touching the skin. A 3D printed case could be combined with elastic, in a similar way to the Myo. Alternatively electrodes could be mounted into sweatbands or sleeves.
