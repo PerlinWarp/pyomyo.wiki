@@ -45,7 +45,10 @@ https://www.olimex.com/Products/Duino/Shields/SHIELD-EKG-EMG/open-source-hardwar
 + Schematics and board in eagle are provided
 
 [icibici - £20 open source brain computer interface](https://icibici.github.io/site/)
-
+  
+[Gravity: Analog single channel EMG Sensor by OYMotion / dfrobot](https://wiki.dfrobot.com/Analog_EMG_Sensor_by_OYMotion_SKU_SEN0240)  
+Used in [this](https://www.youtube.com/watch?v=QjK82QfulCU) video project.  
+  
 TaoBao BrainLab - [Storepage](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-17562958114.34.42a9719apMFllD&id=619734336326) - [Info page](https://www.yuque.com/cs/products/rwe87o)
 
 ### Prosthetics
