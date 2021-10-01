@@ -1,4 +1,4 @@
-*This page is a work in progress and probably full of errors, feel free to send corrections on the [discord](https://discord.gg/rJGJYNKK).*  
+*This page is a work in progress and probably full of errors, feel free to send corrections on the [discord](https://discord.com/invite/mG58PVyk83).*  
 <p align="center">
 <img src="https://media0.giphy.com/media/zKslp7Cgrf56l3poxq/giphy.gif" alt="SteamVR finger tracking" width="800"/>
 </p>
