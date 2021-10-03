@@ -26,7 +26,8 @@ Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https:
 #### Basic Tutorials
 * Myoware Alpha circuit, start here, [instructables link](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/)
 * [Designing a portable EMG based on the BBC micro:bit](https://blog.thomaspoulet.fr/portable-emg-microbit/) 
-  
+* [Extremely simple INA128 EMG](https://hive.blog/steemstem/@dexterdev/evil-genius-series-building-a-crude-emg-circuit)  
+ 
 #### Intermediate Tutorials  
 * [Control anything using your muscles – How to build an EMG amplifier](https://greenhecktech.wordpress.com/2016/09/14/control-anything-using-your-muscles/)  
   
