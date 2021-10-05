@@ -8,7 +8,10 @@ pip install pyomyo
 PyoMyo uses the dongle included to communicate with the Myo.
 PyoMyo communicates to the dongle over serial which then sends BLE packets to the Myo.
 
+The examples folder contains many ways to use the library. Feel free to copy and paste examples into your own project.  
+The simplest example just gets values from the Myo and prints them out, the code is listed below:     
 
+### Multithreaded example 
 Here is a basic example of using the PyoMyo in a multithreaded way to print out EMG readings:
 ```
 import multiprocessing
