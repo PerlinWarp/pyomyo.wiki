@@ -60,3 +60,10 @@ Ian Davis, Amazing engineer making mechanical fast prosthetics - [YouTube](https
 
 26 year old builds $8,000 mind-controlled bionic arms - TrueLimb - [Freethink article](https://www.freethink.com/series/challengers/prosthetic-arm)  
 OpenBionics - [Website](https://openbionics.com/)
+  
+### Neuroscience Education  
+#### Courses  
+Berkeley Neurotech course - [GitHub](https://github.com/neurotech-berkeley/neurotech-course)  
+
+#### Textbooks
+Principles of Neural Science - [The bible of NeuroScience](https://neurology.mhmedical.com/book.aspx?bookID=1049#59138619)  
