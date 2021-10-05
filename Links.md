@@ -1,3 +1,9 @@
+## Table of Contents  
+* [Making an EMG](https://github.com/PerlinWarp/pyomyo/wiki/Links/_edit#making-hardware)  
+* [Prosthetics](https://github.com/PerlinWarp/pyomyo/wiki/Links/_edit#prosthetics)  
+* [Neuroscience Education](https://github.com/PerlinWarp/pyomyo/wiki/Links/_edit#neuroscience-education)  
+  
+## Resources
 __**Project Links**__
 
 **Repos**  
@@ -15,11 +21,8 @@ ETH Zurich - TapID - [Project Page](https://siplab.org/projects/TapID) - [Paper 
 Twitter - https://twitter.com/perlinwarp  
 Reddit - https://www.reddit.com/user/PerlinWarp/  
 
-## Resources
-
-Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https://www.youtube.com/watch?v=vxlPQZIwYRc)
-
 ### Making hardware
+Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https://www.youtube.com/watch?v=vxlPQZIwYRc)  
 [Here's What's Preventing You From Finishing Projects - Zack Freedman, YouTube](https://www.youtube.com/watch?v=L1j93RnIxEo)  
 [Delsys Intro to sEMG - Detection and Recording](https://www.delsys.com/downloads/TUTORIAL/semg-detection-and-recording.pdf)  
   
@@ -62,6 +65,9 @@ Ian Davis, Amazing engineer making mechanical fast prosthetics - [YouTube](https
 OpenBionics - [Website](https://openbionics.com/)
   
 ### Neuroscience Education  
+ 
+Mike X Cohen - [YouTube](https://www.youtube.com/channel/UCUR_LsXk7IYyueSnXcNextQ/videos?view=0&sort=p&flow=grid)  
+  
 #### Courses  
 Berkeley Neurotech course - [GitHub](https://github.com/neurotech-berkeley/neurotech-course)  
 
