@@ -1,7 +1,7 @@
 ## Table of Contents  
-* [Making an EMG](https://github.com/PerlinWarp/pyomyo/wiki/Links/_edit#making-hardware)  
-* [Prosthetics](https://github.com/PerlinWarp/pyomyo/wiki/Links/_edit#prosthetics)  
-* [Neuroscience Education](https://github.com/PerlinWarp/pyomyo/wiki/Links/_edit#neuroscience-education)  
+* [Making an EMG](https://github.com/PerlinWarp/pyomyo/wiki/Links#making-hardware)  
+* [Prosthetics](https://github.com/PerlinWarp/pyomyo/wiki/Links#prosthetics)  
+* [Neuroscience Education](https://github.com/PerlinWarp/pyomyo/wiki/Links#neuroscience-education)  
   
 ## Resources
 __**Project Links**__
