@@ -43,10 +43,12 @@ Try the tutorial out and experiment, you could:
 * Try adding more keypresses to the `dino_handler` and expand the code to work on other games, like space invaders.   
 
 There are two big problems for a classifier like this:
-* Cross Session Generalization  
+* **Cross Session Generalization**   
 Skin temperature, electrode positioning and sweat are some of the many factors which change EMG readings, making a classifier that works despite these changes is difficult.   
   
-* Cross Subject Generalization  
+![Myo data from two different people from Myo.com](https://raw.githubusercontent.com/PerlinWarp/Neuro-Breakout/main/media/Myo-Blog-Signals.gif)  
+* **Cross Subject Generalization**   
+Above is an image from the [Myo blog](https://developerblog.myo.com/big-data/), showing data from two different people making the exact same gesture.
 EMG data is thought to be uniquely identifiable for many reasons. The strength of muscles, thickness of the wrist etc all mean that a classifier trained on one person is unlikely to work on another. As you can be identified by your sEMG data, you should think before sharing any data gathered using the Myo.  
   
 When gathering training data for a classifier, experimental setup needs to be considered carefully. Common practices are to fully charge the Myo and then wear it for 10 minutes to allow the temperature of the electrodes to warm to the temperature of your skin.   
