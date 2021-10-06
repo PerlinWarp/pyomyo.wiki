@@ -1,24 +1,16 @@
-   
-
 ### Basics
-First install pyomyo, which should also install it's only dependency pyserial.
-```
-pip install pyomyo
-```
-
+This tutorial assumes you have the Myo dongle pictured below.   
 <img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" width="400"/>  
 
 PyoMyo uses the dongle included to communicate with the Myo.
 PyoMyo communicates to the dongle over serial which then sends BLE packets to the Myo.
-
-The examples folder contains many ways to use the library. Feel free to copy and paste examples into your own project.  
-The simplest example just gets values from the Myo and prints them out, the code is listed below in the [multithreaded code example](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started#multithreaded-example).  
 
 ### Running some examples
 Plug the blue dongle into your PC and slide the Myo up to your forearm, if the Myo is charged the motion will cause it to turn on and light the onboard LEDs.   
 The git repo includes the library and some examples to plot some EMG values from the Myo, open a terminal and run the commands below:  
 ```
 git clone https://github.com/PerlinWarp/pyomyo.git
+# Install pyomyo and its only dependency pyserial.
 pip install pyomyo
 cd pyomyo/examples
 # Make sure to run this command in Command prompt / bash NOT git bash
@@ -29,7 +21,20 @@ Try tensing muscles in your hand and watch the values change.
 Once you're ready to move on click inside the terminal and press `CTRL + C` to exit.  
 
 If this did not work, see [Common Problems](https://github.com/PerlinWarp/pyomyo/wiki/Common-Problems).
+
+### Making Dinosaurs Jump
+<p align="center">
+<img src="https://media2.giphy.com/media/XLJsQgg3wWpV6TZMuF/giphy.gif  " alt="Using pyomyo for chrome dinosaurs" width="800"/>
+</p>
+
+pyomyo includes a very simple classifier (`simple_classifier.py`) that can be used in real time. `dino_jump.py` shows how we can use that to generate keypresses to play games. When the classifier is running, clicking inside the pygame window and pressing a numerical key from 0 to 9 will label the data from the Myo as a class from 0 to 9 and save them in the `data/` directory as numpy arrays.  
   
+To get started open `dino_jump.py` in your favorite text editor and read the tutorial at the top. 
+Try the tutorial out and experiment, you could:  
+* Try different gestures out to trigger the jump.  
+* Try training data on one hand, then moving the Myo or switching hands to see if it still works.  
+* Try adding more keypresses to the dino_handler and expand the code to work on other games, like space invaders.   
+
 ### Multithreaded code example 
 Here is a basic example of using the PyoMyo in a multithreaded way to print out EMG readings:
 ```
