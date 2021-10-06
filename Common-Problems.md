@@ -4,6 +4,11 @@
 serial.serialutil.SerialException: could not open port 'COM3': PermissionError(13, 'Access is denied.', None, 5)
 ```
 This is a Windows only problem where a serial port can only be accessed from one thread. 
+* Make sure that no other programs are currently using this serial port. 
+* If the Myo's bar light is on and you just exited a program that was connected to the Myo, you may need to reboot the Myo.    
+Plug it into charge and then disconnect it.   
+
+If these 2 solutions did not work, it could be due to the code:
 A Myo object made can only be accessed inside the thread it was made in.
 
 For example:
