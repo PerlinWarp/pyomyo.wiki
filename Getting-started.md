@@ -40,16 +40,26 @@ To get started open `dino_jump.py` in your favorite text editor and read the tut
 Try the tutorial out and experiment, you could:  
 * Try different gestures out to trigger the jump.  
 * Try training data on one hand, then moving the Myo or switching hands to see if it still works.  
-* Try adding more keypresses to the dino_handler and expand the code to work on other games, like space invaders.   
+* Try adding more keypresses to the `dino_handler` and expand the code to work on other games, like space invaders.   
 
 There are two big problems for a classifier like this:
 * Cross Session Generalization  
 Skin temperature, electrode positioning and sweat are some of the many factors which change EMG readings, making a classifier that works despite these changes is difficult.   
   
 * Cross Subject Generalization  
-EMG data is thought to be uniquely identifiable for many reasons. The strength of muscles, thickness of the wrist etc all mean that a classifier trained on one person is unlikely to work on another. 
+EMG data is thought to be uniquely identifiable for many reasons. The strength of muscles, thickness of the wrist etc all mean that a classifier trained on one person is unlikely to work on another. As you can be identified by your sEMG data, you should think before sharing any data gathered using the Myo.  
   
 When gathering training data for a classifier, experimental setup needs to be considered carefully. Common practices are to fully charge the Myo and then wear it for 10 minutes to allow the temperature of the electrodes to warm to the temperature of your skin.   
+  
+**What next?**  
+Depending on who you are you may want to:  
+* Run all the other examples and figure out what they do.   
+* Learn how pyomyo works by reading the [Multithreaded code example](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started#multithreaded-code-example).  
+* Use the Myo to [play Breakout](https://github.com/PerlinWarp/Neuro-Breakout) (A Myo regression example).  
+* Use `data_collector.py` to generate a csv of your EMG data to analyse.
+* Star the repo to help it show up in search results ;) 
+* [Join the Discord](https://discord.gg/mG58PVyk83) and tell me about all the mistakes in this tutorial.  
+* Read about [the bigger picture](https://github.com/PerlinWarp/pyomyo/wiki/Why-should-you-care%3F) of this project. 
   
 ### Multithreaded code example 
 Here is a basic example of using the PyoMyo in a multithreaded way to print out EMG readings:
@@ -105,9 +115,6 @@ if __name__ == "__main__":
 Try plugging in the dongle and moving the Myo, if the LEDs are on, they are listening for your dongle.
 Note: Unless sent a power off command, the Myo never turns off. If it does turn off, charging it will cause it to turn on. The Myo does sleep, but putting it on or moving it should turn it back on. 
 
-<img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." width="400"/>  
-
-The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand. See [Myo Placement](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement) for more details.  
 If the LEDs turn orange and the Myo vibrates, you should see readings coming though.  
 Try making a fist and squeezing, you should see some change in values.   
   
