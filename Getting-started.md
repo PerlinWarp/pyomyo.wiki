@@ -1,3 +1,6 @@
+   
+
+### Basics
 First install pyomyo, which should also install it's only dependency pyserial.
 ```
 pip install pyomyo
@@ -9,9 +12,25 @@ PyoMyo uses the dongle included to communicate with the Myo.
 PyoMyo communicates to the dongle over serial which then sends BLE packets to the Myo.
 
 The examples folder contains many ways to use the library. Feel free to copy and paste examples into your own project.  
-The simplest example just gets values from the Myo and prints them out, the code is listed below:     
+The simplest example just gets values from the Myo and prints them out, the code is listed below in the [multithreaded code example](https://github.com/PerlinWarp/pyomyo/wiki/Getting-started#multithreaded-example).  
 
-### Multithreaded example 
+### Running some examples
+Plug the blue dongle into your PC and slide the Myo up to your forearm, if the Myo is charged the motion will cause it to turn on and light the onboard LEDs.   
+The git repo includes the library and some examples to plot some EMG values from the Myo, open a terminal and run the commands below:  
+```
+git clone https://github.com/PerlinWarp/pyomyo.git
+pip install pyomyo
+cd pyomyo/examples
+# Make sure to run this command in Command prompt / bash NOT git bash
+python plot_emgs.py
+```
+The Myo should vibrate and a plot of the live EMG values should be displayed on your screen.  
+Try tensing muscles in your hand and watch the values change.  
+Once you're ready to move on click inside the terminal and press `CTRL + C` to exit.  
+
+If this did not work, see [Common Problems](https://github.com/PerlinWarp/pyomyo/wiki/Common-Problems).
+  
+### Multithreaded code example 
 Here is a basic example of using the PyoMyo in a multithreaded way to print out EMG readings:
 ```
 import multiprocessing
