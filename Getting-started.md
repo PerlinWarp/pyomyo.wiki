@@ -1,7 +1,9 @@
 ### Basics
 This tutorial assumes you have the Myo dongle pictured below.   
-<img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" width="400"/>  
+<img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" height="300"/>
+<img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." height="300"/>  
 
+The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand. See [Myo Placement](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement) for more details.   
 PyoMyo uses the dongle included to communicate with the Myo.
 PyoMyo communicates to the dongle over serial which then sends BLE packets to the Myo.
 
@@ -17,10 +19,15 @@ cd pyomyo/examples
 python plot_emgs.py
 ```
 The Myo should vibrate and a plot of the live EMG values should be displayed on your screen.  
-Try tensing muscles in your hand and watch the values change.  
+Try:
+* Tensing muscles in your hand and watch the values change.  
+* Putting the Myo in different places on your arm. 
+* Sliding a finger under one of the electrodes and watching the respective channel change.
+     
 Once you're ready to move on click inside the terminal and press `CTRL + C` to exit.  
 
-If this did not work, see [Common Problems](https://github.com/PerlinWarp/pyomyo/wiki/Common-Problems).
+If this did not work, see [Common Problems](https://github.com/PerlinWarp/pyomyo/wiki/Common-Problems).  
+Help is also available on the discord in the pyomyo channel, [which can be joined using this link.](https://discord.gg/mG58PVyk83)
 
 ### Making Dinosaurs Jump
 <p align="center">
@@ -35,6 +42,15 @@ Try the tutorial out and experiment, you could:
 * Try training data on one hand, then moving the Myo or switching hands to see if it still works.  
 * Try adding more keypresses to the dino_handler and expand the code to work on other games, like space invaders.   
 
+There are two big problems for a classifier like this:
+* Cross Session Generalization  
+Skin temperature, electrode positioning and sweat are some of the many factors which change EMG readings, making a classifier that works despite these changes is difficult.   
+  
+* Cross Subject Generalization  
+EMG data is thought to be uniquely identifiable for many reasons. The strength of muscles, thickness of the wrist etc all mean that a classifier trained on one person is unlikely to work on another. 
+  
+When gathering training data for a classifier, experimental setup needs to be considered carefully. Common practices are to fully charge the Myo and then wear it for 10 minutes to allow the temperature of the electrodes to warm to the temperature of your skin.   
+  
 ### Multithreaded code example 
 Here is a basic example of using the PyoMyo in a multithreaded way to print out EMG readings:
 ```
@@ -105,6 +121,4 @@ To:
 m = Myo(mode=emg_mode.PREPROCESSED)
 ```
 Squeezing your fist should now increase the values printed.
-
-Help is available on the discord in the pyomyo channel, [which can be joined using this link.](https://discord.gg/mG58PVyk83)
  
