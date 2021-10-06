@@ -1,7 +1,7 @@
 ### Basics
 This tutorial assumes you have the Myo dongle pictured below.   
-<img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" height="300"/>
-<img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." height="300"/>  
+<img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" height="200"/>
+<img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." height="200"/>  
 
 The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand. See [Myo Placement](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement) for more details.   
 PyoMyo uses the dongle included to communicate with the Myo.
