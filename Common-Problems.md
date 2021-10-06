@@ -1,3 +1,5 @@
+On Windows, do not run python programs inside of the Git Bash terminal. I recommend the [new Windows Terminal](https://devblogs.microsoft.com/commandline/introducing-windows-terminal/)    
+  
 ## Serial Exceptions
 ```
  raise SerialException("could not open port {!r}: {!r}".format(self.portstr, ctypes.WinError()))
