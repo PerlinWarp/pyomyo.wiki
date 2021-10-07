@@ -34,7 +34,8 @@ Help is also available on the discord in the pyomyo channel, [which can be joine
 <img src="https://media2.giphy.com/media/XLJsQgg3wWpV6TZMuF/giphy.gif  " alt="Using pyomyo for chrome dinosaurs" width="800"/>
 </p>
 
-pyomyo includes a very simple classifier (`simple_classifier.py`) that can be used in real time. `dino_jump.py` shows how we can use that to generate keypresses to play games. When the classifier is running, clicking inside the pygame window and pressing a numerical key from 0 to 9 will label the data from the Myo as a class from 0 to 9 and save them in the `data/` directory as numpy arrays.  
+pyomyo includes a very simple classifier (`simple_classifier.py`) that can be used in real time. `dino_jump.py` shows how we can use that to generate keypresses to play games. When the classifier is running, clicking inside the pygame window and pressing a numerical key from 0 to 9 will label the data from the Myo as a class from 0 to 9 and save them in the `data/` directory as numpy arrays. 
+When a class is detected, the  `dino_handler` function is run with the class number as a parameter, if class 1 is detected then the space key is pressed using pynput which can be installed with `pip install pynput`.  
   
 To get started open `dino_jump.py` in your favorite text editor and read the tutorial at the top. 
 Try the tutorial out and experiment, you could:  
