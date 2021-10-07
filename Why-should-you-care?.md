@@ -5,6 +5,9 @@
 
 **TL;DR** I've spent the last year working on EMG for finger tracking. As large tech companies are investing more into AR and VR, the input tech lags behind the output heavily. Smart glasses in particular have this problem. Using Siri on the tube is awkward, so is visual hand tracking. They both gather data from people nearby. EMG doesn't and can be used to detect signals that don't actually cause the hands to move. Possibly allowing for you to type with your hands in your pocket. The above demo shows pyomyo working with Half Life Alyx in VR, with SteamVR support and it would work even if I didn't have hands.
 
+Facebook, following their acquisition of CTRL-Labs for between [$500 million and $1 billion](https://www.theverge.com/2019/9/23/20881032/facebook-ctrl-labs-acquisition-neural-interface-armband-ar-vr-deal), definitely believe that EMG is going to change the future of HCI. I believe this too, however what your EMG data says about you is not yet known. It's uniqueness could be used for advertiser [fingerprinting](https://en.wikipedia.org/wiki/Device_fingerprint), to track you across the web in a way no privacy plug-ins could stop. It's been suggested that EMG can predict your emotions under the mechanism that when stressed your muscles become tense. Always consider the value of your data. 
+
+## The bigger picture behind EMG + XR
 ### Output has advanced, input has not. 
 While display technology has advanced from writing to screens to VR, input technology has been much slower to develop. 
 Typewriter is one of the longest words you can type using just the top row of a qwerty keyboard, a layout created in the early 1870s.
