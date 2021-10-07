@@ -55,8 +55,10 @@ Used in [this](https://www.youtube.com/watch?v=QjK82QfulCU) video project.
   
 TaoBao BrainLab - [Storepage](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w4002-17562958114.34.42a9719apMFllD&id=619734336326) - [Info page](https://www.yuque.com/cs/products/rwe87o)
 
-somOS sEMG Wristband - [Hackaday](https://hackaday.io/project/170338-a-semg-brain-machine-interface)
-
+somOS sEMG Wristband - [Hackaday](https://hackaday.io/project/170338-a-semg-brain-machine-interface)  
+  
+OpenEEG - [Website Link](http://openeeg.sourceforge.net/)  
+  
 ### Prosthetics
   
 Ian Davis, Amazing engineer making mechanical fast prosthetics - [YouTube](https://www.youtube.com/channel/UCv1xxFkEiAdCVy6foEEUIvw)  
