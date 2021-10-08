@@ -27,19 +27,26 @@ Apart from the electrodes, care has to be taken to create a wearable design that
 The voltage of EMG signals differs between individuals but an amplitude between tens of μV and few odd mV can be expected. For a computer to read these signals an ADC (Analog to Digital Converter) is needed, these have a voltage range and a resolution. We need to pick an amplifier with a gain that maximizes the spread of the ADC that will be used. [5]
 
 Some initial choices are:
-* INA106 - Very cheap but low gain, Used in the MyoWare Alpha design, see [here](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/).   
-[Datasheet.](https://www.ti.com/lit/ds/symlink/ina106.pdf)
 * INA128 - Has better characteristics than the INA106, used in the [Super Simple EMG Circuit](https://hackaday.io/project/8823-super-simple-muscle-emg-sensor).  
 [Datasheet.](https://www.ti.com/lit/ds/symlink/ina128.pdf)
+* INA106 - Very cheap but low gain, Used in the MyoWare Alpha design, see [here](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/).   
+[Datasheet.](https://www.ti.com/lit/ds/symlink/ina106.pdf)
 
+Note the INA106 is a 1 op amp design, called an instrumentation amplifier but really a difference amplifier, using 1 op amp inside. These chips are part of a multi stage design and usually followed by other op amps for further gain.
+Unlike the INA106, The INA128 is a proper instrumentation amplifier, using 3 op amps internally.
 
 ## 3. Filtering
 A bandpass filter allows for basic noise removal, and is much easier to implement in hardware than in software.
-Creating a design which reduces the noise picked up is also key. For example using a wired design with a charging laptop will generate lots of noise due to the shared ground, unplugging the laptop is a less noisy and safer way to operate but working over Bluetooth is even better. 
+Creating a design which reduces the noise picked up is also key. For example using a wired design with a charging laptop will generate lots of noise due to the shared ground, unplugging the laptop is a less noisy and safer way to operate but working over Bluetooth Low Energy (BLE) is even better. 
 
 ## 4. Decoding
 After the ADC, further preprocessing could be done but that all depends on the use case. For classification or regression, machine learning and deep learning techniques like LSTMs could be used, but for simpler projects smooth averaging might be enough as demonstrated in [NeuroBreakout](https://github.com/PerlinWarp/Neuro-Breakout).
 
+The decisions made around filtering and decoding will influence what micro controller you use. Some chips have special Digital Signal Processing capabilities and some even support [TensorFlow Lite for Microcontrollers](https://www.tensorflow.org/lite/microcontrollers). Tensorflow Light for microcontrollers supports predictions using Dense and Convolutional layers. Recurrent layers are [not yet currently supported](https://github.com/tensorflow/tensorflow/issues/36688). See [Zack Freedman's Small Brain, Big Think: AI on the Edge](https://www.youtube.com/watch?v=iTj0lcVSIVU) for more info.
+
+One recommendation is the [Arduino Nano 33 BLE sense](https://store.arduino.cc/products/arduino-nano-33-ble-sense-with-headers) due to its BLE support, IMU, Gesture sensor and support for TensorFlow Lite for Microcontrollers. 
+
+I **strongly** recommend communicating over BLE for both safety reasons and to reduce noise that would be picked up from being connected to a PC and therefore mains. If you need to be wired, use a laptop and don't charge it while wearing electrodes.
 
 ## Sources:
 [1] - M. Z. Jamal, “Signal Acquisition Using Surface EMG and Circuit Design Considerations for Robotic Prosthesis,” in Computational Intelligence in Electromyography Analysis, G. R. Naik, Ed. Rijeka: IntechOpen, 2012.  
