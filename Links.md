@@ -20,7 +20,11 @@ ETH Zurich - TapID - [Project Page](https://siplab.org/projects/TapID) - [Paper 
 **Other**  
 Twitter - https://twitter.com/perlinwarp  
 Reddit - https://www.reddit.com/user/PerlinWarp/  
-
+  
+**News coverage**  
+SadlyItsBradley - [Tracking fingers in VR with your BRAIN!](https://www.youtube.com/watch?v=xQ1ky7NCS50)  
+Mixed.de - [SteamVR: finger tracking via neuro-interface](https://mixed.de/steamvr-fingertracking-per-neuro-interface/) - [English Translated](https://mixed-de.translate.goog/steamvr-fingertracking-per-neuro-interface/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en-GB&_x_tr_pto=nui)
+  
 ### Making hardware
 Making a Basic EMG using just a micro:bit (Good for teaching) - [YouTube](https://www.youtube.com/watch?v=vxlPQZIwYRc)  
 [Here's What's Preventing You From Finishing Projects - Zack Freedman, YouTube](https://www.youtube.com/watch?v=L1j93RnIxEo)  
