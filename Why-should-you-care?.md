@@ -8,6 +8,10 @@
 Facebook, following their acquisition of CTRL-Labs for between [$500 million and $1 billion](https://www.theverge.com/2019/9/23/20881032/facebook-ctrl-labs-acquisition-neural-interface-armband-ar-vr-deal), definitely believe that EMG is going to change the future of HCI. I believe this too, however what your EMG data says about you is not yet known. It's uniqueness could be used for advertiser [fingerprinting](https://en.wikipedia.org/wiki/Device_fingerprint), to track you across the web in a way no privacy plug-ins could stop. It's been suggested that EMG can predict your emotions under the mechanism that when stressed your muscles become tense. Always consider the value of your data. 
 
 ## The bigger picture behind EMG + XR
+1. Output has advanced, input has not.
+2. EMG is better than EEG for input.
+3. Neuroscience agrees
+
 ### Output has advanced, input has not. 
 While display technology has advanced from writing to screens to VR, input technology has been much slower to develop. 
 Typewriter is one of the longest words you can type using just the top row of a qwerty keyboard, a layout created in the early 1870s.
