@@ -36,6 +36,17 @@ Note the INA106 is a 1 op amp design, called an instrumentation amplifier but re
 Unlike the INA106, The INA128 is a proper instrumentation amplifier, using 3 op amps internally.
 
 ## 3. Filtering
+
+**Key Terms**  
+low-pass filter - lets signals **low**er than a selected cutoff frequency **pass**through.  
+high-pass filter - lets signals **high**er than a selected cutoff frequency **pass**through.  
+band-pass filter - lets signals within a certain range passthrough, can be made by having a high-pass follow a low-pass or vice-versa.  
+notch filter - lets everything **but** signals within a certain range pass.    
+<p align="center">
+<img src="https://www.allaboutcircuits.com/uploads/articles/Davis_intro_to_filters_filter_types.jpg" />
+[Filter response curves from all about circuits: <a href="https://www.allaboutcircuits.com/technical-articles/an-introduction-to-filters/">Source</a>]  
+</p>
+  
 A bandpass filter allows for basic noise removal, and is much easier to implement in hardware than in software.
 Creating a design which reduces the noise picked up is also key. For example using a wired design with a charging laptop will generate lots of noise due to the shared ground, unplugging the laptop is a less noisy and safer way to operate but working over Bluetooth Low Energy (BLE) is even better. 
 
