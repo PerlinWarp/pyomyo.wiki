@@ -4,13 +4,9 @@ pyomyo includes a simple_classifier script that allows for live labelling and pr
 Running `python simple_classifier.py` will launch a window that listens for incoming data and keypresses.  
 Pressing a numerical key from 0-9 will label incoming data as that class.
 
-![Labelling data for finger classification](https://media0.giphy.com/media/jxeVMaghXTPwjaIaGT/giphy.gif?cid=790b76112be32a885ae14cac0c5aa89ba98d61261157e93b&rid=giphy.gif&ct=g)
+![Labelling data for finger classification](https://media4.giphy.com/media/jxeVMaghXTPwjaIaGT/giphy.gif)
 
-<p align="center">
-<img src="https://media4.giphy.com/media/jxeVMaghXTPwjaIaGT/giphy.gif" alt="Labelling data" width="800"/>
-</p>
-
-In the above gif, I am labelling the movement of each finger as a number from 1 to 5 using 0 as resting.  
+In the above [gif](https://media4.giphy.com/media/jxeVMaghXTPwjaIaGT/giphy.gif), I am labelling the movement of each finger as a number from 1 to 5 using 0 as resting.  
 I make a gesture with my right hand and label it with my left hand.   
 Note that consistent placement and rotation of the Myo on the skin is key to getting good data, for more info see [the placement section of the wiki](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement) for more detail.  
 
