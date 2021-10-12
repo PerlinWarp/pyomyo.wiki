@@ -5,7 +5,7 @@
 [Myo Placement](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement)  
   
 ### The big picture
-[Why should I care?](https://github.com/PerlinWarp/pyomyo/wiki/Why-should-you-care%3F)  
+[Why should you care?](https://github.com/PerlinWarp/pyomyo/wiki/Why-should-you-care%3F)  
 [The need for new, accessible hardware](https://github.com/PerlinWarp/pyomyo/wiki/The-need-for-new,-accessible-hardware)   
 [Basics of EMG Design](https://github.com/PerlinWarp/pyomyo/wiki/The-basics-of-EMG-design)  
   
