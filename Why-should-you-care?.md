@@ -35,7 +35,7 @@ EMG sensors could be embedded into a watch and pick up tiny changes in neural ac
 
 ### Neuralink and BCIs for control
 <p align="center">
-<img src="https://media1.giphy.com/media/yAoAa5IE9pwOrKRoLG/giphy.gif?cid=790b7611be50a9f1efd2bd1d73c8264b13e1df1bc3596143&rid=giphy.gif" alt="Monkey MindPong" width="800"/>
+<img src="https://media1.giphy.com/media/yAoAa5IE9pwOrKRoLG/giphy.gif?cid=790b7611be50a9f1efd2bd1d73c8264b13e1df1bc3596143&rid=giphy.gif" alt="Monkey MindPong" width="600"/>
 </p>
 
 A recent Neuralink demo, [Monkey MindPong](https://www.youtube.com/watch?v=rsCul1sp4hQ) shows a nine year old Macaque playing Pong with its Neuralink.  
@@ -43,29 +43,44 @@ Although an amazing accomplishment, the monetary cost involved in this project i
 
 When starting this project, I wrote an example of using the Myo to play breakout. Code [here](https://github.com/PerlinWarp/Neuro-Breakout).
   
-![Neuro-Breakout](https://media2.giphy.com/media/sexh40j6dqOd5Z2uUh/giphy.gif?cid=790b7611822c91be4857c1739b3922c26dab21be8dd6f757&rid=giphy.gif&ct=g)
+<p align="center">
+<img src="https://media2.giphy.com/media/sexh40j6dqOd5Z2uUh/giphy.gif?cid=790b7611822c91be4857c1739b3922c26dab21be8dd6f757&rid=giphy.gif&ct=g" alt="Neuro-Breakout" width="600"/>
+</p>
 
 This is an extremely simple project from an EMG point of view. The control part is [one line of code, with a few lines to stop jitters](https://github.com/PerlinWarp/Neuro-Breakout/blob/afc9abf319597721699734673cbe71c591c1143c/predictor.py#L9). 
 
 From a privacy point of view, if I do not want the EMG to gather data, I can just take it off, however removing a brain chip is not an easy task.
 
-## What does the neuroscience say?
-In 1937 the famous neuroscientist Wilder Penfield, drew a map of the brain by stimulating different areas of living patients' brains and noting their responses, the created map has been largely unaltered to this day and shows us that our brains were built to control our hands. 
-
-![A 2-D cortical motor homunculus from Wikipedia.](https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Motor_homunculus.svg/330px-Motor_homunculus.svg.png)
-
-Above is a map of the human motor system and shows a large part of our brain is used to control our hands. 
-Our hands are incredibly impressive from an engineering point of view, creating a robot that can pick up a glass of water that it has no prior information on is difficult from a control task, but something a toddler can do. 
-
 ### The need for a meta layer
 Back in 2018 (hence the flag, it was the World Cup), I was reading signals from an EEG inside a kids star wars toy.
   
-![Turning on an LED with EEG](https://media2.giphy.com/media/g1dvD9bp1bPyHRDC0c/giphy.gif?cid=790b7611241f89f70f61fb63391dd631819a6484176c1f46&rid=giphy.gif&ct=g)
+<p align="center">
+<img src="https://media2.giphy.com/media/g1dvD9bp1bPyHRDC0c/giphy.gif?cid=790b7611241f89f70f61fb63391dd631819a6484176c1f46&rid=giphy.gif&ct=g" alt="Turning on an LED with EEG" width="600"/>
+</p>
 
-When I think hard enough to turn the light on, it comes on, I then look to see that it worked, and the light goes off. 
-When I am looking at the light I am no longer thinking to turn to light on. At that moment I am observing the light. This is a subtle but important difference.
-
-For this reason, I am not convinced it's a good idea to control things with our thoughts, our thoughts change all the time, we do not always want all of our thoughts to become actions, we need to think about it first then decide and then do.  
-Luckily we have evolved a system to solve this exact problem, the central nervous system. 
+At the start of this gif:
+1. I think to turn the LED on.
+2. The LED turns on.
+3. I look at the LED and it turns off. 
+  
+When I am observing the LED, I am no longer just thinking about turning it on.  
+As I am not trying to turn it on, it turns off. 
+This difference in thoughts, is subtle important.  
+  
+Eventually I can train myself to turn the LED on, while observing it, but I have to retrain myself which takes some time and effort.  
+Generally, I do not want to control things with my thoughts, I want to control them with my intentions.  
+Thoughts change all the time, I need to be able to consider an action in my thoughts without it actually happening. There needs to be a system that can separate thoughts from intentions.
+Luckily this system exists, it's the central nervous system which has evolved specifically to solve this problem and every one of us learns how to use it when we are born.  
 
 We can use EMG to read from this system, without the need for implanting chips in our brain or the ethical and privacy nightmares which that would cause.
+
+## What does the neuroscience say?
+In 1937 the famous neuroscientist Wilder Penfield, drew a map of the brain by stimulating different areas of living patients' brains and noting their responses, the created map has been largely unaltered to this day and shows us that our brains were built to control our hands. 
+
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Motor_homunculus.svg/330px-Motor_homunculus.svg.png" alt="A 2-D cortical motor homunculus from Wikipedia." width="200"/>
+</p>
+
+Above is a map of the human motor system and shows a large part of our brain is used to control our hands.   
+Our hands are incredibly impressive from an engineering point of view, creating a robot that can pick up a glass of water that it has no prior information on is difficult from a control task, but something a toddler can do.   
+Humans have this great control system built in which can be harnessed by EMG. 
