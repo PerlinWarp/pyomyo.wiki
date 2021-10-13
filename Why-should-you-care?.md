@@ -84,3 +84,10 @@ In 1937 the famous neuroscientist Wilder Penfield, drew a map of the brain by st
 Above is a map of the human motor system and shows a large part of our brain is used to control our hands.   
 Our hands are incredibly impressive from an engineering point of view, creating a robot that can pick up a glass of water that it has no prior information on is difficult from a control task, but something a toddler can do.   
 Humans have this great control system built in which can be harnessed by EMG. 
+
+<p align="center">
+<img src="https://o.quizlet.com/vCVL-woQa7Jyn1hQgBOBTA.png" alt="Motor Unit Recruitment" width="400"/>  <br>
+[Henneman's size principle - Motor Unit recruitment curve]
+</p>
+
+Recently much of the research in EMG has focused on using high dimensional sEMG sensor arrays to measure individual motor units. The activation of motor units at the beginning of the recruitment curve do not likely cause a visible movement of the muscle and are much harder to fatigue. This technology could allow for the creation of a keyboard, which you does not require physical movement to type.   
