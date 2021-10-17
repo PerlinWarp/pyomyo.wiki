@@ -5,8 +5,20 @@ Python Open-source Myo library (PyoMyo) is a driver made for the Thalmic Labs My
 # The Myo
 ![An image of the Myo armband from the front.](https://miro.medium.com/max/1050/0*759lqfB_1AcpBMi_.jpg)
 
-The Myo is a consumer 8 channel armband capable of recording sEMG data at 200 Hz. The raw signal is digitised with an 8-bit analog-to-digital converter giving measurements from -128 to 127. This 8-bit signed data can be streamed directly (mode 0x03) or data can be filtered and then sent (mode 0x02). Data can also be rectified (by taking the absolute value) and filtered on the band and then streamed over Bluetooth Low Energy (BLE) at 50 Hz (mode 1).
+The Myo is a consumer 8 channel armband capable of recording sEMG data at 200 Hz. The raw signal is digitised with an 8-bit analog-to-digital converter giving measurements from -128 to 127. This 8-bit signed data can be streamed directly (mode 0x03) or data can be filtered and then sent (mode 0x02). Data can also be rectified (by taking the absolute value) and filtered on the band and then streamed over Bluetooth Low Energy (BLE) at 50 Hz (mode 0x01).
 
+In pyomyo:  
+* emg_mode.PREPROCESSED (0x01) - 50Hz 
+Sends 50Hz data that has been rectified and filtered, using a hidden 0x01 mode.  
+
+* emg_mode.FILTERED (0x02) - 200Hz 
+Alvipe added the ability to also get filtered non-rectified sEMG (thanks Alvipe).  
+
+* emg_mode.RAW (0x03) - 200Hz  
+This data is unrectified but scales from -128 and 127.  
+  
+Pyomyo often uses the preprocessed 50Hz mode as the data is already filtered, see [Neuro-Breakout/MyoEMGPreprocessing.ipynb](https://github.com/PerlinWarp/Neuro-Breakout/blob/main/Notebooks/MyoModesCompared/MyoEMGPreprocessing.ipynb) for more detail.
+  
 ### Comparison to other libraries:
 To interface with the Myo, Thalmic Labs provide Windows software that interfaces with the proprietary Bluetooth Dongle, which since 2018 can no longer be officially downloaded, but can be found online. However Thalmic Labs did release the [BLE specification](https://github.com/thalmiclabs/myo-bluetooth) and [many third-party libraries](https://github.com/balandinodidonato/MyoToolkit/blob/master/Software%20for%20Thalmic's%20Myo%20armband.md) for using the Myo exist, each with different limitations.
 
