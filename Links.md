@@ -81,3 +81,11 @@ Berkeley Neurotech course - [GitHub](https://github.com/neurotech-berkeley/neuro
 
 #### Textbooks
 Principles of Neural Science - [The bible of NeuroScience](https://neurology.mhmedical.com/book.aspx?bookID=1049#59138619)  
+
+### Anatomy
+
+Forearm flexor muscles - [The Noted Anatomist YouTube](https://www.youtube.com/watch?v=jtKZA6sHdAY)  
+Forearm extensor muscles - [The Noted Anatomist YouTube](https://www.youtube.com/watch?v=WkQjUNdP2JM)  
+  
+Extensor Muscles Of The Thumb - [Dr. Ebraheim's YouTube](https://www.youtube.com/watch?v=Wx2kew_ut_Y)  
+Motions of the Thumb - [Dr. Ebraheim's YouTube](https://www.youtube.com/watch?v=b-05riM9YaI)
