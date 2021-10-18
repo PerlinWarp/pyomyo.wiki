@@ -1,7 +1,8 @@
 ![The Myo has 8 channels, where channel 4 has the LED](https://i.imgur.com/2WXnYIp.png)
 
-The Myo should be placed above the muscle you wish to measure, this is usually on the forearm.
-
+The Myo should be placed above the muscle you wish to measure, this is usually on the forearm as most muscles controlling the fingers are exterior to the hand and inside the forearm. Intrinsic muscles inside the hand do account for some motion of the hand and therefore reading forearm muscles alone will not allow for full reconstruction of all possible hand movements. The muscles of the forearms are layered, meaning some muscles readings will be attenuated by other muscles closer to the sEMG sensor.   
+Tl;dr - Myo placement really matters, you should be able to justify where you put the Myo for experiments and why. 
+  
 ### Anatomy 
 There are over 30 muscles in the hand [1], many movements of the hand use muscles in the forearm connected to thin tendons. Muscles responsible for finger movement lie further away from the forearm surface skin than the muscles responsible for hand movement [2, p. 763]. This causes sEMG signals responsible for finger movement to have a lower amplitude and larger amount of noise than those responsible for arm movement, due to attenuation and filtering from forearm signals. Several electrodes are therefore required to disambiguate finger movement [3]. Some humans even have more muscles than others, for example, the palmaris longus which flexes the wrist joint is absent in about 15% of the population [2, p. 767], increasing cross subject variation of sEMG data.
 <p align="center">
@@ -16,10 +17,7 @@ Many papers complain about the accuracy of their models in predicting the angles
 <img src="https://i.imgur.com/bUZA3mc.jpg" alt="Mid Forearm cross section" width="500">  <br>
  [Cross section of the right middle forearm (palm supination): <a href="https://www.sciencedirect.com/science/article/pii/S0208521621000322#f0015">Source</a>]  
 </p>
-Which shows a placement of the Myo and the muscles that would be measured strongly by the Myo, however the paper states it positioned the Myo on the proximal forearm, perhaps as they were not aware how the muscles change as you move down the forearm. The figure does show how the flexor pollicis longus,   
-    
-  
-  
+Which shows a placement of the Myo and the muscles that would be measured strongly by the Myo, however the paper states it positioned the Myo on the proximal forearm, perhaps as they were not aware how the muscles change as you move down the forearm. The figure does show how the flexor pollicis longus changes shape as you move down the forearm.   
     
 **Not all muscles are in the forearm**  
 <p align="center">
@@ -28,6 +26,7 @@ Which shows a placement of the Myo and the muscles that would be measured strong
 </p>
   
 The muscle that abducts (spreads) the index, middle and ring fingers are the dorsal interossei. Adduction (opposite of abduction, pulling together) is achieved by the palmar interossei. Both of these muscles are intrinsic (located in the hand), therefore would likely be undetected by placing the Myo in the forearm.  
+The Opponens Pollicis Muscle opposes the first carpometacarpal joint of the thumb. It is an intrinsic muscle to the hand, making it hard to measure with the Myo.  
    
 **Thumb Muscles:**  
 Extensor Pollicis Longus - Extends the Thumb  
