@@ -10,6 +10,17 @@ There are over 30 muscles in the hand [1], many movements of the hand use muscle
 
 The above image shows that placing the Myo in different positions down the forearm will change what muscles the sensors sit on top of.
 
+Many papers complain about the accuracy of their models in predicting the angles of the thumb but never give a hypothesis on why, these same papers often do not justify the positioning of the Myo. The best paper I have found in this regard is by Pallotti et al. which included this figure of the **mid** forearm [4], not the proximal forearm which is most commonly used:   
+  
+<p align="center">
+<img src="https://i.imgur.com/bUZA3mc.jpg" alt="Mid Forearm cross section" width="500">  <br>
+ [Cross section of the right middle forearm (palm supination): <a href="https://www.sciencedirect.com/science/article/pii/S0208521621000322#f0015">Source</a>]  
+</p>
+Which shows a placement of the Myo and the muscles that would be measured strongly by the Myo, however the paper states it positioned the Myo on the proximal forearm, perhaps as they were not aware how the muscles change as you move down the forearm. The figure does show how the flexor pollicis longus,   
+    
+  
+  
+    
 **Not all muscles are in the forearm**  
 <p align="center">
 <img src="https://teachmeanatomy.info/wp-content/uploads/Dorsal-and-Palmar-Interossei-Muscles-of-the-Hand.jpg)" alt="Interosseous Muscles of the hand" width="600">  <br>
@@ -31,3 +42,4 @@ Extensor Indicis Proprius  - Extends the index finger
 [1] - How do hands work? Institute for Quality and Efficiency in Health Care (IQWiG), 2018.  
 [2] - R. L. Drake, W. Vogl, and A. W. M. Mitchell, Gray’s Anatomy for Students. Elsevier, 2019.  
 [3] - A. H. Al-Timemy, G. Bugmann, J. Escudero, and N. Outram, “Classification of finger movements for the dexterous hand prosthesis control with surface electromyography,” IEEE J Biomed Health Inform, vol. 17, no. 3, pp. 608–618, May 2013. [Research Gate Link](https://www.researchgate.net/publication/260487273_Classification_of_Finger_Movements_for_the_Dexterous_Hand_Prosthesis_Control_With_Surface_Electromyography)
+[4]	A. Pallotti, G. Orengo, and G. Saggio, “Measurements comparison of finger joint angles in hand postures between an sEMG armband and a sensory glove,” Biocybernetics and Biomedical Engineering, vol. 41, no. 2, pp. 605–616, Apr. 2021.
