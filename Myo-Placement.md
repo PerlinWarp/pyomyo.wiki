@@ -3,6 +3,8 @@
 The Myo should be placed above the muscle you wish to measure, this is usually on the forearm as most muscles controlling the fingers are exterior to the hand and inside the forearm. Intrinsic muscles inside the hand do account for some motion of the hand and therefore reading forearm muscles alone will not allow for full reconstruction of all possible hand movements. The muscles of the forearms are layered, meaning some muscles readings will be attenuated by other muscles closer to the sEMG sensor.   
 Tl;dr - Myo placement really matters, you should be able to justify where you put the Myo for experiments and why. 
   
+It's important to maintain good contact with the skin, if the Myo seems too loose and moves around you can use the 8 included sizing clips to tighten it. These clips can also be 3D printed using the STL [here](https://www.thingiverse.com/thing:4751471). 
+
 ### Anatomy 
 There are over 30 muscles in the hand [1], many movements of the hand use muscles in the forearm connected to thin tendons. Muscles responsible for finger movement lie further away from the forearm surface skin than the muscles responsible for hand movement [2, p. 763]. This causes sEMG signals responsible for finger movement to have a lower amplitude and larger amount of noise than those responsible for arm movement, due to attenuation and filtering from forearm signals. Several electrodes are therefore required to disambiguate finger movement [3]. Some humans even have more muscles than others, for example, the palmaris longus which flexes the wrist joint is absent in about 15% of the population [2, p. 767], increasing cross subject variation of sEMG data.
 <p align="center">
