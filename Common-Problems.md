@@ -6,7 +6,7 @@ On Windows, do not run python programs inside of the Git Bash terminal. I recomm
 serial.serialutil.SerialException: could not open port 'COM3': PermissionError(13, 'Access is denied.', None, 5)
 ```
 This is a Windows only problem where a serial port can only be accessed from one thread. 
-* Make sure that no other programs are currently using this serial port. 
+* Make sure that no other programs are currently using this serial port. This includes Myo Connect. 
 * If the Myo's bar light is on and you just exited a program that was connected to the Myo, you may need to reboot the Myo.    
 Plug it into charge and then disconnect it.   
 
