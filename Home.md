@@ -6,7 +6,9 @@ Python Open-source Myo library (PyoMyo) is a driver made for the Thalmic Labs My
 ![An image of the Myo armband from the front.](https://miro.medium.com/max/1050/0*759lqfB_1AcpBMi_.jpg)
 
 The Myo is a consumer 8 channel armband capable of recording sEMG data at 200 Hz. The raw signal is digitised with an 8-bit analog-to-digital converter giving measurements from -128 to 127. This 8-bit signed data can be streamed directly (mode 0x03) or data can be filtered and then sent (mode 0x02). Data can also be rectified (by taking the absolute value) and filtered on the band and then streamed over Bluetooth Low Energy (BLE) at 50 Hz (mode 0x01).
-
+  
+The included BlueGiga BLE dongle (FCC ID 2ACKV-TLD1B) uses a virtual COM port to send BLE data without needing a BLE library, this helps to get cross platform BLE support which can be difficult otherwise.    
+  
 In pyomyo:  
 * emg_mode.PREPROCESSED (0x01) - 50Hz 
 Sends 50Hz data that has been rectified and filtered, using a hidden 0x01 mode.  
