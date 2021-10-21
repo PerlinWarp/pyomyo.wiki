@@ -62,6 +62,8 @@ TaoBao BrainLab - [Storepage](https://item.taobao.com/item.htm?spm=a1z10.5-c-s.w
 somOS sEMG Wristband - [Hackaday](https://hackaday.io/project/170338-a-semg-brain-machine-interface)  
   
 OpenEEG - [Website Link](http://openeeg.sourceforge.net/)  
+
+Elemyo - [Website Link](https://www.elemyo.com/)
   
 ### Prosthetics
   
