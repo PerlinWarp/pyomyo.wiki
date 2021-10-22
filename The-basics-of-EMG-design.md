@@ -8,7 +8,7 @@ Differential amplification is often used in sEMG to eliminate large noise signal
 ### What do I need to make one?
 1. Acquire some signal (Electrodes)
 2. Amplify the signal (Instrumentation Amplifiers or Operational Amplifiers)
-3. Filter the signal (Bandpass filters, Op Amps etc)
+3. Filter the signal (Sallen-Key second order filter, Bandpass filters, Op Amps etc)
 4. Decode the signal (An ADC, some computation and a lot of knowledge)
 
 ## 1. Acquiring signal
@@ -49,7 +49,9 @@ notch filter - lets everything **but** signals within a certain range pass.
   
 A bandpass filter allows for basic noise removal, and is much easier to implement in hardware than in software.
 Creating a design which reduces the noise picked up is also key. For example using a wired design with a charging laptop will generate lots of noise due to the shared ground, unplugging the laptop is a less noisy and safer way to operate but working over Bluetooth Low Energy (BLE) is even better. 
-
+  
+When building filters, using an active second order filter such as a Sallen-Key topology is recommended. For a comparison between active and Sallen-Key filters see [this YouTube tutorial](https://www.youtube.com/watch?v=z7HT7CmRhaQ).   
+  
 ## 4. Decoding
 After the ADC, further preprocessing could be done but that all depends on the use case. For classification or regression, machine learning and deep learning techniques like LSTMs could be used, but for simpler projects smooth averaging might be enough as demonstrated in [NeuroBreakout](https://github.com/PerlinWarp/Neuro-Breakout).
 
