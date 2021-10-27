@@ -27,9 +27,12 @@ Apart from the electrodes, care has to be taken to create a wearable design that
 The voltage of EMG signals differs between individuals but an amplitude between tens of μV and few odd mV can be expected. For a computer to read these signals an ADC (Analog to Digital Converter) is needed, these have a voltage range and a resolution. We need to pick an amplifier with a gain that maximizes the spread of the ADC that will be used. [5]
 
 Some initial choices are:
-* INA128 - Has better characteristics than the INA106, used in the [Super Simple EMG Circuit](https://hackaday.io/project/8823-super-simple-muscle-emg-sensor).  
+* INA128 - Has better characteristics than the INA106, used in the [Super Simple EMG Circuit](https://hackaday.io/project/8823-super-simple-muscle-emg-sensor) and [PsyLink](https://psylink.me/).    
 [Datasheet.](https://www.ti.com/lit/ds/symlink/ina128.pdf)
-* INA106 - Very cheap but low gain, Used in the MyoWare Alpha design, see [here](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/).   
+* INA333 - Better input impedance than the INA128. Sadly not available in a DIP package, but can be purchased in a PCB in the [CJMCU-333 module](https://blog.robertelder.org/cjmcu-333-ina-333-instrumentation-amplifier/). The INA333 was chosen for [this 2021 paper](https://www.mdpi.com/2079-6374/11/11/411/html), which details the process of EMG design.       
+[Datasheet.](https://www.ti.com/lit/ds/symlink/ina333.pdf)  
+* INA106 - Very cheap but low gain. 
+Used in the MyoWare Alpha design, see [here](https://www.instructables.com/Muscle-EMG-Sensor-for-a-Microcontroller/).   
 [Datasheet.](https://www.ti.com/lit/ds/symlink/ina106.pdf)
 
 Note the INA106 is a 1 op amp design, called an instrumentation amplifier but really a difference amplifier, using 1 op amp inside. These chips are part of a multi stage design and usually followed by other op amps for further gain.
