@@ -7,11 +7,11 @@
 __**Project Links**__
 
 **Repos**  
-Python Opensource Myo Library:  
-https://github.com/PerlinWarp/pyomyo
-
-open-gloves driver:  
-https://github.com/LucidVR/opengloves-driver
+[pyomyo](https://github.com/PerlinWarp/pyomyo) - Python Opensource Myo Library.  
+[NeuroBreakout](https://github.com/PerlinWarp/Neuro-Breakout) - Using the Myo to play Breakout.  
+[NeuroGloves](https://github.com/PerlinWarp/NeuroGloves/wiki) - Using the Myo to play SteamVR games.  
+  
+[open-gloves driver](https://github.com/LucidVR/opengloves-driver) - Using a dataglove to play SteamVR games.  
 
 **Related Projects**  
 Lucid Gloves - Data gloves for VR, including haptics - [YouTube Link](https://www.youtube.com/watch?v=nmP8iGaPbeI)   
