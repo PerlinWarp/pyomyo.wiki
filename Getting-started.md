@@ -65,6 +65,7 @@ Depending on who you are you may want to:
 * Star the repo to help it show up in search results ;) 
 * [Join the Discord](https://discord.gg/mG58PVyk83) and tell me about all the mistakes in this tutorial.  
 * Read about [the bigger picture](https://github.com/PerlinWarp/pyomyo/wiki/Why-should-you-care%3F) of this project. 
+* [Use the Myo to play SteamVR games.](https://github.com/PerlinWarp/NeuroGloves) 
   
 ### Multithreaded code example 
 Here is a basic example of using the PyoMyo in a multithreaded way to print out EMG readings:
