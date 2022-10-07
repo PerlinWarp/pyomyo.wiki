@@ -3,6 +3,7 @@ This tutorial assumes you have the Myo dongle pictured below.
 <img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" height="200"/>
 <img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." height="200"/>  
 
+
 The Myo should be placed at the thickest part of your forearm, with the bar status LED is facing down towards your hand. See [Myo Placement](https://github.com/PerlinWarp/pyomyo/wiki/Myo-Placement) for more details.   
 PyoMyo uses the dongle included to communicate with the Myo.
 PyoMyo communicates to the dongle over serial which then sends BLE packets to the Myo.
@@ -31,7 +32,7 @@ Help is also available on the discord in the pyomyo channel, [which can be joine
 
 ### Making Dinosaurs Jump
 <p align="center">
-<img src="https://media2.giphy.com/media/XLJsQgg3wWpV6TZMuF/giphy.gif  " alt="Using pyomyo for chrome dinosaurs" width="800"/>
+<img src="https://github.com/PerlinWarp/pyomyo/blob/host-gifs/media/dinosaur.gif?raw=true" alt="Using pyomyo for chrome dinosaurs" width="800"/>
 </p>
 
 pyomyo includes a very simple classifier ([`Classifier.py`](https://github.com/PerlinWarp/pyomyo/blob/main/src/pyomyo/Classifier.py)) that can be used in real time. [`dino_jump.py`](https://github.com/PerlinWarp/pyomyo/blob/main/examples/dino_jump.py) is built on top of `Classifier.py` and shows how we can use it to generate keypresses to play games. 
