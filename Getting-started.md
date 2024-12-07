@@ -135,4 +135,9 @@ To:
 m = Myo(mode=emg_mode.PREPROCESSED)
 ```
 Squeezing your fist should now increase the values printed.
+
+If you are trying to run a XGBoost classifier on mac, you would want to 
+```
+brew install libomp 
+```
  
