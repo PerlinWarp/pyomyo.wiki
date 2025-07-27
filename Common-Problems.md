@@ -1,6 +1,18 @@
 On Windows, do not run python programs inside of the Git Bash terminal. I recommend the [new Windows Terminal](https://devblogs.microsoft.com/commandline/introducing-windows-terminal/)    
   
 ## Serial Exceptions
+  
+### Linux Permission Error
+```
+PermissionError: [Errno 13] Permission denied: '/dev/ttyACM0'
+```
+If you're on Linux, you may need to be added to the 'dialout' group. Run:
+```
+sudo adduser $USER dialout
+```
+ 
+
+### Windows Serial Exception 
 ```
  raise SerialException("could not open port {!r}: {!r}".format(self.portstr, ctypes.WinError()))
 serial.serialutil.SerialException: could not open port 'COM3': PermissionError(13, 'Access is denied.', None, 5)
