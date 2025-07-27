@@ -1,6 +1,6 @@
 ### Basics
 This tutorial assumes you have the Myo dongle pictured below.   
-<img src="http://developerblog.myo.com/content/images/2015/03/2015-03-26-11-28-27.jpg" alt="Myo Dongle" height="200"/>
+<img src="https://github.com/user-attachments/assets/945849e5-acee-46b9-938e-fb9d3860bf0c" alt="Myo Dongle" height="200"/>
 <img src="https://i.imgur.com/mU2bloA.jpg" alt="Myo placed on the forearm." height="200"/>  
 
 
