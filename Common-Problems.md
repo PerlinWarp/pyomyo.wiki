@@ -10,6 +10,7 @@ If you're on Linux, you may need to be added to the 'dialout' group. Run:
 ```
 sudo adduser $USER dialout
 ```
+Log out then log back into your computer after running the dialout script. Make sure you're connected to Myo via Bluetooth before running scripts.
  
 
 ### Windows Serial Exception 
